@@ -63,7 +63,6 @@ By default, the app attempts to open in:
 - Microsoft Edge  
 - or Google Chrome  
 
-If neither is installed, you can edit the browser path in app.py to change the default behavior.
 ---
 
 
