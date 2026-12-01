@@ -31,16 +31,7 @@ This chatbot was developed using HTML, CSS, JavaScript (frontend) and Flask + Py
 
 ---
 
-## 📦 Setup Instructions
-```bash
-git clone https://github.com/aaminansariofficial/SNGC-College-ChatBot.git
-cd SNGC-College-ChatBot
-python -m venv venv
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-# (Select 'A' i.e. Yes To All if prompted)
-venv\Scripts\activate
-pip install -r requirements.txt
-```
+
 
 ---
 
@@ -73,28 +64,11 @@ By default, the app attempts to open in:
 - or Google Chrome  
 
 If neither is installed, you can edit the browser path in app.py to change the default behavior.
-
 ---
 
-## 👨‍💻 Authors & Contributors
 
-- Aamin Ansari  
-  🔗 GitHub: https://github.com/aaminansariofficial  
-  🔗 LinkedIn: https://linkedin.com/in/aaminansari  
 
-- Mohsin Khan  
-- Sumeet Mishra  
-- Ravish Singh  
-
----
-
-## 📄 License
-This project is licensed under the MIT License.  
-You are free to use, modify, and share it with proper credit.
-
----
-
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Inspired by an open-source tutorial on YouTube  
 - Modified and enhanced using ChatGPT and self-learning  
